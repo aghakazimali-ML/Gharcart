@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "GharCart Admin",
+    "slug": "gharcart-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.gharcart.admin",
+      "adaptiveIcon": {
+        "backgroundColor": "#c9480a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "scheme": "gharcartadmin",
+    "backgroundColor": "#fff7f0",
+    "primaryColor": "#c9480a",
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#c9480a",
+          "icon": "./assets/notification-icon.png",
+          "defaultChannel": "orders"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#c9480a"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f81f8ec2-4226-42df-bbf4-38507934055d"
+      }
+    },
+    "owner": "kazimali0101",
+    "ios": {
+      "bundleIdentifier": "com.gharcart.admin",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}

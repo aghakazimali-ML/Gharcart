@@ -1,0 +1,7 @@
+.env*
+data
+test.js
+.claude
+README.md
+PHOTOS.md
+admin-app

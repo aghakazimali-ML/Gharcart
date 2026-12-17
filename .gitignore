@@ -1,0 +1,23 @@
+# Secrets and local settings: never commit
+.env
+.env.*
+!.env.example
+.vercel/
+admin-app/google-services.json
+*firebase-adminsdk*.json
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+
+# Customer orders (personal data)
+data/
+
+# Tools and build output
+node_modules/
+.claude/
+.omc/
+**/.omc/
+admin-app/.expo/
+admin-app/dist/

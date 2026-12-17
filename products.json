@@ -1,0 +1,273 @@
+[
+  {
+    "slug": "heating-belt",
+    "name": "Rechargeable Heating Belt",
+    "nav": "Heating belt",
+    "price": 2190,
+    "regularPrice": 2400,
+    "stockPhotos": true,
+    "photos": [
+      {
+        "src": "/img/belt-1.jpg",
+        "alt": "Person resting both hands on their lower back"
+      },
+      {
+        "src": "/img/belt-2.jpg",
+        "alt": "Person holding their stomach"
+      },
+      {
+        "src": "/img/belt-3.jpg",
+        "alt": "Woman relaxing on a blue sofa with a book"
+      }
+    ],
+    "short": "Cordless warmth for your waist, tummy or lower back.",
+    "description": "Strap it on, press the button and get on with your day. The belt runs on its own battery, so you can wear it at your desk, on the sofa or in the car. It is a comfortable way to keep warm during period cramps or when your back feels stiff.",
+    "steps": [
+      "Charge the belt fully before first use.",
+      "Wrap it over a thin layer of clothing and adjust the strap.",
+      "Press the button and start on the lowest heat."
+    ],
+    "specs": {
+      "Heat levels": "50, 55 and 60 °C",
+      "Display": "Shows the current level",
+      "Fit": "Adjustable strap",
+      "Power": "Rechargeable battery",
+      "Control": "One button"
+    },
+    "note": "Do not sleep with it on or use it on broken or numb skin. Ask a doctor first if you are pregnant or have a medical condition.",
+    "window": "/img/belt-3.jpg",
+    "roman": {
+      "description": "Belt pehnein, button dabayein aur apna kaam karte rahein. Yeh apni battery se chalti hai, is liye aap ise desk par, sofay par ya gaari mein pehen sakte hain. Period ke dard ya kamar ki akran mein yeh aram deh garmahat deti hai.",
+      "steps": [
+        "Pehli dafa istemal se pehle belt poori charge karein.",
+        "Patle kapray ke upar lapet kar strap apne hisab se set karein.",
+        "Button dabayein aur sab se kam heat se shuru karein."
+      ],
+      "specs": {
+        "Heat levels": [
+          "Heat levels",
+          "50, 55 aur 60 °C"
+        ],
+        "Display": [
+          "Display",
+          "Chalta hua level dikhata hai"
+        ],
+        "Fit": [
+          "Fitting",
+          "Strap chhota bara ho sakta hai"
+        ],
+        "Power": [
+          "Power",
+          "Rechargeable battery"
+        ],
+        "Control": [
+          "Control",
+          "Ek button"
+        ]
+      },
+      "note": "Ise pehen kar na soyein, aur zakhmi ya sunn jild par istemal na karein. Agar aap hamla hain ya koi bimari hai to pehle doctor se poochein."
+    }
+  },
+  {
+    "slug": "wrist-bp-monitor",
+    "name": "Wrist Blood Pressure Monitor",
+    "nav": "BP monitor",
+    "price": 2990,
+    "regularPrice": 3300,
+    "stockPhotos": true,
+    "photoNote": "The photo shows an arm cuff. This product is worn on the wrist.",
+    "photos": [
+      {
+        "src": "/img/bp-1.jpg",
+        "alt": "Hand holding a digital blood pressure monitor with a clear screen"
+      },
+      {
+        "src": "/img/bp-2.jpg",
+        "alt": "Digital blood pressure monitor being used at home"
+      }
+    ],
+    "short": "Blood pressure and pulse at home, with one button.",
+    "description": "Wrap the cuff around your left wrist, press once and sit still. The large numbers are easy to read and the monitor also has voice output, which helps older family members use it on their own.",
+    "steps": [
+      "Sit quietly for a few minutes before you start.",
+      "Fasten the cuff on your left wrist, just below the palm.",
+      "Hold your wrist at heart level, press the button and stay still."
+    ],
+    "specs": {
+      "Measures": "Upper and lower pressure, pulse",
+      "Memory": "Up to 99 readings each for two people",
+      "Voice": "Yes",
+      "Charging": "USB Type-C",
+      "Weight": "About 110 g"
+    },
+    "note": "Home readings do not replace a doctor. Never change medicine because of a reading alone.",
+    "window": "/img/bp-1.jpg",
+    "roman": {
+      "description": "Cuff ko bayein kalai par bandhein, ek dafa button dabayein aur aram se baithein. Numbers baray aur saaf hain, aur monitor mein awaz bhi hai, is liye ghar ke buzurg ise khud istemal kar sakte hain.",
+      "steps": [
+        "Shuru karne se pehle chand minute khamoshi se baithein.",
+        "Cuff ko bayein kalai par, hatheli se thora neeche bandhein.",
+        "Kalai ko dil ki satah par rakhein, button dabayein aur hilein nahi."
+      ],
+      "specs": {
+        "Measures": [
+          "Kya naapta hai",
+          "Upar aur neeche ka blood pressure, aur nabz"
+        ],
+        "Memory": [
+          "Memory",
+          "Do logon ke liye, har ek ki 99 readings tak"
+        ],
+        "Voice": [
+          "Awaz",
+          "Haan"
+        ],
+        "Charging": [
+          "Charging",
+          "USB Type-C"
+        ],
+        "Weight": [
+          "Wazan",
+          "Taqreeban 110 g"
+        ]
+      },
+      "note": "Ghar ki reading doctor ka badal nahi hai. Sirf ek reading dekh kar apni dawai kabhi na badlein."
+    }
+  },
+  {
+    "slug": "eyebrow-trimmer",
+    "name": "2-in-1 Eyebrow & Face Trimmer",
+    "nav": "Face trimmer",
+    "price": 1390,
+    "regularPrice": 1799,
+    "stockPhotos": true,
+    "photos": [
+      {
+        "src": "/img/trimmer-1.jpg",
+        "alt": "Slim white electric beauty tool beside folded pink and cream towels"
+      },
+      {
+        "src": "/img/trimmer-2.jpg",
+        "alt": "Three slim electric beauty tools in green, pink and white"
+      },
+      {
+        "src": "/img/trimmer-3.jpg",
+        "alt": "Close view of a woman with neatly shaped eyebrows"
+      }
+    ],
+    "short": "Two heads: one for brows, one for the rest of your face.",
+    "description": "Use the narrow head to tidy your eyebrows, then switch heads for upper lip, chin and cheeks. A small light shows the fine hairs you would otherwise miss. It fits in a handbag.",
+    "steps": [
+      "Start with clean, dry skin.",
+      "Fit the brow head or the face head.",
+      "Hold the skin gently and move in small strokes."
+    ],
+    "specs": {
+      "Heads": "Eyebrow and facial hair",
+      "Light": "Built in",
+      "Power": "USB rechargeable",
+      "In the box": "Trimmer, two heads, charging cable, cleaning brush, manual"
+    },
+    "note": "Avoid cuts, spots and irritated areas.",
+    "window": "/img/trimmer-3.jpg",
+    "roman": {
+      "description": "Patle head se eyebrows theek karein, phir head badal kar upper lip, thori aur gaalon par istemal karein. Choti si light un bareek baalon ko dikhati hai jo aam tor par nazar nahi aate. Yeh handbag mein aa jata hai.",
+      "steps": [
+        "Jild saaf aur khushk honi chahiye.",
+        "Eyebrow wala ya face wala head lagayein.",
+        "Jild ko halka sa pakrein aur chote strokes mein chalayein."
+      ],
+      "specs": {
+        "Heads": [
+          "Heads",
+          "Eyebrow aur face ke baalon ke liye"
+        ],
+        "Light": [
+          "Light",
+          "Built-in light hai"
+        ],
+        "Power": [
+          "Power",
+          "USB se charge hota hai"
+        ],
+        "In the box": [
+          "Box mein",
+          "Trimmer, do heads, charging cable, safai ka brush, manual"
+        ]
+      },
+      "note": "Zakhm, danon aur jalan wali jagah par istemal na karein."
+    }
+  },
+  {
+    "slug": "4-in-1-stand",
+    "name": "4-in-1 Folding Device Stand",
+    "nav": "Device stand",
+    "price": 2190,
+    "regularPrice": 2350,
+    "stockPhotos": true,
+    "photos": [
+      {
+        "src": "/img/stand-1.jpg",
+        "alt": "Laptop raised on a metal stand on a wooden desk"
+      },
+      {
+        "src": "/img/stand-2.jpg",
+        "alt": "Side view of a laptop on a slim metal stand"
+      },
+      {
+        "src": "/img/stand-3.jpg",
+        "alt": "Laptop on a raised stand beside headphones and a plant"
+      }
+    ],
+    "short": "Holds a laptop, tablet, phone or camera.",
+    "description": "Raise your screen and stop bending over it. The same stand works for a laptop during the day, a phone on video calls and a camera when you are recording. It folds down when you are finished.",
+    "steps": [
+      "Unfold the stand on a flat surface.",
+      "Set the angle that suits your height.",
+      "Place your device in the middle and check that it is steady."
+    ],
+    "specs": {
+      "Fits": "Laptop, tablet, phone, camera",
+      "Angle": "Adjustable",
+      "Rotation": "180°",
+      "Material": "Aluminium",
+      "Colour": "Grey",
+      "Storage": "Folds away"
+    },
+    "window": "/img/stand-3.jpg",
+    "roman": {
+      "description": "Screen ko ooncha karein taake jhukna na pare. Yehi stand din mein laptop, video call par phone aur recording ke waqt camera ke liye kaam aata hai. Kaam khatam ho to fold kar ke rakh dein.",
+      "steps": [
+        "Stand ko hamwar jagah par kholein.",
+        "Apne qad ke hisab se angle set karein.",
+        "Device ko darmiyan mein rakhein aur dekh lein ke stand hil nahi raha."
+      ],
+      "specs": {
+        "Fits": [
+          "Kis ke liye",
+          "Laptop, tablet, phone, camera"
+        ],
+        "Angle": [
+          "Angle",
+          "Upar neeche ho sakta hai"
+        ],
+        "Rotation": [
+          "Rotation",
+          "180°"
+        ],
+        "Material": [
+          "Material",
+          "Aluminium"
+        ],
+        "Colour": [
+          "Rang",
+          "Grey"
+        ],
+        "Storage": [
+          "Rakhna",
+          "Fold ho jata hai"
+        ]
+      }
+    }
+  }
+]
